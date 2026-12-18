@@ -1,0 +1,132 @@
+{
+  "so_dong_huan_luyen": 40837,
+  "so_dong_kiem_tra": 10210,
+  "ti_le_roi_bo_huan_luyen": 0.288194529470823,
+  "ti_le_roi_bo_kiem_tra": 0.2881488736532811,
+  "so_fold_cv": 5,
+  "ti_le_mau_tinh_chinh": 0.5,
+  "mo_hinh_cuoi": "Gradient Boosting (HGB)",
+  "tham_so": {
+    "learning_rate": 0.05,
+    "max_iter": 300,
+    "max_leaf_nodes": 25,
+    "min_samples_leaf": 100,
+    "l2_regularization": 10.0,
+    "max_features": 0.4
+  },
+  "nguong": 0.2450327815069269,
+  "nguong_top_10": 0.4695061631878447,
+  "muc_nguy_co": [
+    "Thấp",
+    "Cần theo dõi",
+    "Nguy cơ cao - ưu tiên chăm sóc"
+  ],
+  "do_do_cv": {
+    "roc_auc": 0.6873511911779515,
+    "roc_auc_std": 0.008979119579366833,
+    "nguong": 0.2450327815069269,
+    "accuracy": 0.5690917550260793,
+    "precision": 0.3775938838948164,
+    "recall": 0.7637862180304189,
+    "f1": 0.5053548840477864,
+    "ti_le_du_doan_roi_bo": 0.5829517349462497
+  },
+  "do_do_test": {
+    "mo_hinh": "Gradient Boosting (HGB)",
+    "nguong": 0.2450327815069269,
+    "roc_auc": 0.6836266142673226,
+    "accuracy": 0.5637610186092067,
+    "precision": 0.3736208625877633,
+    "recall": 0.7596872875594833,
+    "f1": 0.5008964589870013,
+    "ti_le_du_doan_roi_bo": 0.5858961802154751,
+    "lift_top_10%": 1.9442556084296394,
+    "TN": 3521,
+    "FP": 3747,
+    "FN": 707,
+    "TP": 2235
+  },
+  "so_thanh_phan_pca_95": 46,
+  "so_cum_kmeans": 4,
+  "cot_quan_trong": [
+    "CurrentEquipmentDays",
+    "MonthlyMinutes",
+    "MonthsInService",
+    "PercChangeMinutes",
+    "MonthlyRevenue",
+    "TotalRecurringCharge",
+    "UniqueSubs",
+    "CreditRating",
+    "PeakCallsInOut",
+    "OffPeakCallsInOut"
+  ],
+  "lich_su_hoc": {
+    "so_dong_sub_train": 32669,
+    "so_dong_validation": 8168,
+    "tham_so_rf": {
+      "n_estimators": 200,
+      "max_features": 0.3,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced_subsample"
+    },
+    "tham_so_cay": {
+      "max_depth": 8,
+      "min_samples_leaf": 100,
+      "class_weight": "balanced"
+    },
+    "k_knn": 50,
+    "so_diem_train_knn": 8000
+  },
+  "giai_thich_chenh_lech": {
+    "so_dac_trung": 107,
+    "so_cot_so": 34,
+    "so_cot_0_1": 73,
+    "so_cot_so_lech_manh": 26,
+    "so_cap_tuong_quan_cao": 12,
+    "dac_trung_knn_gon": [
+      "CurrentEquipmentDays",
+      "TotalRecurringCharge",
+      "RetentionCalls",
+      "MadeCallToRetentionTeam",
+      "HandsetWebCapable",
+      "MonthlyMinutes",
+      "PercChangeMissing",
+      "CustomerCareCalls",
+      "InboundCalls",
+      "OffPeakCallsInOut"
+    ]
+  },
+  "thoi_gian_chay_phut": 6.194424482186635,
+  "phien_ban": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "mo_hinh_rf_goc": {
+    "do_do_cv": {
+      "roc_auc": 0.6752730558400925,
+      "roc_auc_std": 0.008518087085977753,
+      "nguong": 0.4223340966035202,
+      "accuracy": 0.5711976883708402,
+      "precision": 0.37683397683397685,
+      "recall": 0.7463675758348203,
+      "f1": 0.5008124518942957,
+      "ti_le_du_doan_roi_bo": 0.5708058868183266
+    },
+    "do_do_test": {
+      "mo_hinh": "Random Forest",
+      "nguong": 0.4223340966035202,
+      "roc_auc": 0.6717560414949528,
+      "accuracy": 0.5667972575905974,
+      "precision": 0.3720407810609988,
+      "recall": 0.7318150917743032,
+      "f1": 0.49329820139764,
+      "ti_le_du_doan_roi_bo": 0.5667972575905974,
+      "lift_top_10%": 1.8354860639021071,
+      "TN": 3634,
+      "FP": 3634,
+      "FN": 789,
+      "TP": 2153
+    }
+  }
+}

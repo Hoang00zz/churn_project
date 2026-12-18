@@ -1,0 +1,19 @@
+CÁCH CHẠY PROJECT TRÊN WINDOWS (không cần PyCharm, không cần gõ lệnh)
+=====================================================================
+
+Lần đầu trên một máy mới (chỉ làm một lần):
+  1. Cài Python 3.13 từ https://www.python.org/downloads/
+     Khi cài, nhớ tick ô "Add python.exe to PATH".
+  2. Bấm đúp cai_dat.bat: tạo môi trường .venv trong thư mục này và cài thư viện
+     (vài phút, tải khoảng vài trăm MB). Không thay đổi cài đặt nào của Windows;
+     muốn gỡ thì xóa thư mục .venv.
+
+Mỗi lần dùng:
+  3. Bấm đúp mo_app.bat: trình duyệt tự mở ứng dụng tại http://localhost:8501.
+     Giữ cửa sổ đen mở trong lúc dùng; đóng cửa sổ là tắt ứng dụng.
+
+Khi sửa code hoặc dữ liệu (không bắt buộc, kết quả đã có sẵn):
+  4. Bấm đúp huan_luyen.bat: chạy lại eda.py, train.py, scratch_logreg.py, svm.py,
+     nang_cap_hgb.py (khoảng 20-25 phút).
+
+Hình và bảng kết quả có sẵn trong thư mục figures/ và results/ (mở bằng trình xem ảnh, Excel).

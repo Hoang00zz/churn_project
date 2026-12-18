@@ -1,0 +1,10 @@
+﻿dac_trung,auc_mot_chieu,chieu,auc_theo_khoang,so_khoang,chenh_lech
+MonthsInService,0.52773,càng lớn càng dễ rời bỏ,0.59097,10,0.06324
+CurrentEquipmentDays,0.57557,càng lớn càng dễ rời bỏ,0.58819,10,0.01262
+PercChangeMinutes,0.53042,càng nhỏ càng dễ rời bỏ,0.53636,10,0.00593
+TotalRecurringCharge,0.54296,càng nhỏ càng dễ rời bỏ,0.54839,10,0.00544
+AgeHH1,0.51166,càng nhỏ càng dễ rời bỏ,0.51662,8,0.00496
+CreditRating,0.52766,càng nhỏ càng dễ rời bỏ,0.53126,5,0.0036
+OverageMinutes,0.51133,càng lớn càng dễ rời bỏ,0.5141,6,0.00277
+MonthlyRevenue,0.51488,càng nhỏ càng dễ rời bỏ,0.51634,10,0.00146
+MonthlyMinutes,0.53905,càng nhỏ càng dễ rời bỏ,0.53463,10,-0.00442

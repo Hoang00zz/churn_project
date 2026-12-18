@@ -1,0 +1,59 @@
+﻿cot,mo_ta,kieu_goc,so_thieu,so_gia_tri,xu_ly
+CustomerID,Mã khách hàng,int64,0,51047,bỏ (mã định danh)
+Churn,NHÃN: khách hàng có rời bỏ nhà mạng không (Yes/No),str,0,2,"nhãn y (Yes=1, No=0)"
+MonthlyRevenue,Doanh thu trung bình mỗi tháng,float64,156,12665,số
+MonthlyMinutes,Số phút gọi trung bình mỗi tháng,float64,156,2719,số
+TotalRecurringCharge,Tổng phí định kỳ (cước thuê bao cố định),float64,156,214,số
+DirectorAssistedCalls,Số cuộc gọi qua tổng đài viên hỗ trợ (director-assisted),float64,156,146,số
+OverageMinutes,Số phút gọi vượt gói,float64,156,746,số
+RoamingCalls,Số cuộc gọi chuyển vùng (roaming),float64,156,530,số
+PercChangeMinutes,% thay đổi số phút gọi so với giai đoạn trước,float64,367,2262,số
+PercChangeRevenues,% thay đổi doanh thu so với giai đoạn trước,float64,367,2899,số
+DroppedCalls,Số cuộc gọi bị rớt,float64,0,285,số
+BlockedCalls,Số cuộc gọi bị chặn (không kết nối được),float64,0,373,số
+UnansweredCalls,Số cuộc gọi không được trả lời,float64,0,840,số
+CustomerCareCalls,Số cuộc gọi tới bộ phận chăm sóc khách hàng,float64,0,185,số
+ThreewayCalls,Số cuộc gọi ba bên,float64,0,78,số
+ReceivedCalls,Cuộc gọi nhận,float64,0,6121,số
+OutboundCalls,Số cuộc gọi đi,float64,0,787,số
+InboundCalls,Số cuộc gọi đến,float64,0,472,số
+PeakCallsInOut,Số cuộc gọi đi và đến giờ cao điểm,float64,0,1839,số
+OffPeakCallsInOut,Số cuộc gọi đi và đến ngoài giờ cao điểm,float64,0,1669,số
+DroppedBlockedCalls,Số cuộc gọi bị rớt hoặc bị chặn,float64,0,447,số
+CallForwardingCalls,Số cuộc gọi chuyển tiếp,float64,0,31,"bỏ (99.5% giá trị bằng 0, thành hằng số sau khi cắt ngoại lai)"
+CallWaitingCalls,Số cuộc gọi chờ,float64,0,223,số
+MonthsInService,Số tháng đã sử dụng dịch vụ,int64,0,56,số
+UniqueSubs,Số thuê bao khác nhau thuộc tài khoản,int64,0,15,số
+ActiveSubs,Số thuê bao đang hoạt động,int64,0,12,số
+ServiceArea,Mã khu vực dịch vụ (9 ký tự),str,24,747,3 ký tự đầu -> ServiceRegion (one-hot)
+Handsets,Số máy điện thoại đã sử dụng,float64,1,23,số
+HandsetModels,Số mẫu máy điện thoại đã sử dụng,float64,1,13,số
+CurrentEquipmentDays,Số ngày đã dùng thiết bị hiện tại,float64,1,1438,số
+AgeHH1,Tuổi người thứ nhất trong hộ (0 = không rõ),float64,909,43,số
+AgeHH2,Tuổi người thứ hai trong hộ,float64,909,43,số
+ChildrenInHH,Hộ có trẻ em,str,0,2,nhị phân 0/1
+HandsetRefurbished,Máy là hàng tân trang,str,0,2,nhị phân 0/1
+HandsetWebCapable,Máy truy cập web được,str,0,2,nhị phân 0/1
+TruckOwner,Có xe tải,str,0,2,nhị phân 0/1
+RVOwner,Có xe nhà di động (RV),str,0,2,nhị phân 0/1
+Homeownership,"Thông tin sở hữu nhà (Known = có thông tin, Unknown = không có)",str,0,2,nhị phân 0/1
+BuysViaMailOrder,Mua hàng qua thư đặt hàng,str,0,2,nhị phân 0/1
+RespondsToMailOffers,Có phản hồi ưu đãi gửi qua thư,str,0,2,nhị phân 0/1
+OptOutMailings,Đã từ chối nhận thư quảng cáo,str,0,2,nhị phân 0/1
+NonUSTravel,Từng đi ra ngoài nước Mỹ,str,0,2,nhị phân 0/1
+OwnsComputer,Có máy tính,str,0,2,nhị phân 0/1
+HasCreditCard,Có thẻ tín dụng,str,0,2,nhị phân 0/1
+RetentionCalls,Số cuộc gọi tới bộ phận giữ chân khách hàng,int64,0,5,số
+RetentionOffersAccepted,Số ưu đãi giữ chân đã nhận,int64,0,4,số
+NewCellphoneUser,Được biết là người mới dùng di động,str,0,2,nhị phân 0/1
+NotNewCellphoneUser,Được biết KHÔNG phải người mới dùng di động,str,0,2,nhị phân 0/1
+ReferralsMadeBySubscriber,Số lần giới thiệu khách hàng mới,int64,0,13,số
+IncomeGroup,Nhóm thu nhập 1-9 (0 = thiếu thông tin thu nhập),int64,0,10,phân loại -> one-hot
+OwnsMotorcycle,Có xe máy,str,0,2,nhị phân 0/1
+AdjustmentsToCreditRating,Số lần điều chỉnh xếp hạng tín dụng,int64,0,15,số
+HandsetPrice,Giá máy điện thoại (Unknown = không rõ),str,0,16,số
+MadeCallToRetentionTeam,Đã từng gọi tới bộ phận giữ chân khách hàng,str,0,2,nhị phân 0/1
+CreditRating,Xếp hạng tín dụng (1-Highest ... 7-Lowest),str,0,7,số
+PrizmCode,"Phân khúc dân cư PRIZM (Suburban, Town, Rural, Other)",str,0,4,phân loại -> one-hot
+Occupation,Nghề nghiệp,str,0,8,phân loại -> one-hot
+MaritalStatus,Đã kết hôn (Yes/No/Unknown),str,0,3,phân loại -> one-hot

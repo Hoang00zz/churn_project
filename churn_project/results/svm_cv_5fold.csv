@@ -1,0 +1,2 @@
+﻿mo_hinh,roc_auc,roc_auc_std,nguong_toi_uu_f1,accuracy,precision,recall,f1,ti_le_du_doan_roi_bo,thoi_gian_s,auc_fold_1,auc_fold_2,auc_fold_3,auc_fold_4,auc_fold_5
+SVM (rbf),0.6359,0.0078,-0.3851,0.5174,0.3458,0.7567,0.4747,0.6306,586.0221,0.6511,0.6309,0.633,0.6294,0.635

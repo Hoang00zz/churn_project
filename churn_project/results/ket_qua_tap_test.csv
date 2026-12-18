@@ -1,0 +1,2 @@
+﻿mo_hinh,nguong,roc_auc,accuracy,precision,recall,f1,ti_le_du_doan_roi_bo,lift_top_10%,TN,FP,FN,TP
+Gradient Boosting (HGB),0.245,0.6836,0.5638,0.3736,0.7597,0.5009,0.5859,1.9443,3521,3747,707,2235

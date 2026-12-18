@@ -1,0 +1,12 @@
+﻿chi_so,NumPy (gradient descent),scikit-learn (lbfgs)
+J(θ) trên sub-train,0.66678,0.666766
+Số vòng lặp,10000.0,610.0
+Thời gian (giây),48.817876,1.529805
+ROC-AUC (validation),0.632657,0.632713
+BCE có trọng số (validation),0.666388,0.666292
+Precision tại 0.5,0.378349,0.378281
+Recall tại 0.5,0.581988,0.581563
+F1 tại 0.5,0.458577,0.458396
+Tương quan xác suất dự đoán (validation),0.999823,0.999823
+Độ lệch hệ số lớn nhất (thô),0.254741,0.254741
+Độ lệch hệ số lớn nhất (đã quy chuẩn one-hot),0.254741,0.254741

@@ -1,0 +1,13 @@
+﻿dac_trung_1,dac_trung_2,spearman_r
+Handsets,HandsetModels,0.9069
+DroppedCalls,DroppedBlockedCalls,0.8768
+ReceivedCalls,PeakCallsInOut,0.8676
+ReceivedCalls,OffPeakCallsInOut,0.867
+OutboundCalls,OffPeakCallsInOut,0.8415
+UniqueSubs,ActiveSubs,0.8358
+PeakCallsInOut,OffPeakCallsInOut,0.8319
+OutboundCalls,PeakCallsInOut,0.8307
+UnansweredCalls,OffPeakCallsInOut,0.8259
+ReceivedCalls,OutboundCalls,0.8242
+UnansweredCalls,PeakCallsInOut,0.8213
+OutboundCalls,InboundCalls,0.8055

@@ -1,0 +1,5 @@
+﻿buoc,roc_auc_cv,roc_auc_std
+Random Forest đã tinh chỉnh (bản gốc),0.6753,0.0085
+"HGB, cấu hình mặc định, đặc trưng gốc",0.6814,0.0096
+"HGB, cấu hình mặc định, + đặc trưng mới",0.6846,0.0091
+HGB đã tinh chỉnh + đặc trưng mới (mô hình cuối),0.6874,0.009

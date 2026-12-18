@@ -1,0 +1,39 @@
+# Giao diện của app: tông xanh ngọc, font Be Vietnam Pro (giấy phép OFL, nằm trong static/fonts)
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0fdfa"
+textColor = "#0f172a"
+linkColor = "#0f766e"
+borderColor = "#cdeee9"
+showWidgetBorder = true
+baseRadius = "0.6rem"
+font = "Be Vietnam Pro, sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/fonts/BeVietnamPro-Regular.ttf"
+weight = "400"
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/fonts/BeVietnamPro-Medium.ttf"
+weight = "500"
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/fonts/BeVietnamPro-SemiBold.ttf"
+weight = "600"
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/fonts/BeVietnamPro-Bold.ttf"
+weight = "700"

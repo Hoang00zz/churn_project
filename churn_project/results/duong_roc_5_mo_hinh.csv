@@ -1,0 +1,506 @@
+﻿mo_hinh,fpr,tpr
+Logistic Regression,0.0,0.0
+Logistic Regression,0.01,0.0288
+Logistic Regression,0.02,0.05489
+Logistic Regression,0.03,0.07443
+Logistic Regression,0.04,0.09304
+Logistic Regression,0.05,0.11165
+Logistic Regression,0.06,0.12949
+Logistic Regression,0.07,0.14776
+Logistic Regression,0.08,0.16433
+Logistic Regression,0.09,0.17979
+Logistic Regression,0.1,0.20002
+Logistic Regression,0.11,0.21574
+Logistic Regression,0.12,0.23129
+Logistic Regression,0.13,0.24522
+Logistic Regression,0.14,0.25916
+Logistic Regression,0.15,0.27275
+Logistic Regression,0.16,0.28575
+Logistic Regression,0.17,0.30011
+Logistic Regression,0.18,0.31167
+Logistic Regression,0.19,0.32696
+Logistic Regression,0.2,0.3409
+Logistic Regression,0.21,0.3533
+Logistic Regression,0.22,0.36639
+Logistic Regression,0.23,0.37726
+Logistic Regression,0.24,0.38856
+Logistic Regression,0.25,0.40097
+Logistic Regression,0.26,0.41278
+Logistic Regression,0.27,0.42255
+Logistic Regression,0.28,0.43674
+Logistic Regression,0.29,0.44626
+Logistic Regression,0.3,0.45917
+Logistic Regression,0.31,0.46911
+Logistic Regression,0.32,0.4816
+Logistic Regression,0.33,0.49375
+Logistic Regression,0.34,0.50395
+Logistic Regression,0.35,0.51542
+Logistic Regression,0.36,0.52723
+Logistic Regression,0.37,0.53862
+Logistic Regression,0.38,0.55136
+Logistic Regression,0.39,0.56215
+Logistic Regression,0.4,0.57303
+Logistic Regression,0.41,0.58331
+Logistic Regression,0.42,0.59376
+Logistic Regression,0.43,0.60328
+Logistic Regression,0.44,0.6122
+Logistic Regression,0.45,0.62172
+Logistic Regression,0.46,0.63149
+Logistic Regression,0.47,0.64152
+Logistic Regression,0.48,0.65171
+Logistic Regression,0.49,0.66004
+Logistic Regression,0.5,0.67041
+Logistic Regression,0.51,0.67958
+Logistic Regression,0.52,0.68808
+Logistic Regression,0.53,0.69573
+Logistic Regression,0.54,0.70388
+Logistic Regression,0.55,0.7123
+Logistic Regression,0.56,0.72071
+Logistic Regression,0.57,0.72895
+Logistic Regression,0.58,0.73855
+Logistic Regression,0.59,0.74722
+Logistic Regression,0.6,0.75512
+Logistic Regression,0.61,0.76464
+Logistic Regression,0.62,0.77271
+Logistic Regression,0.63,0.78163
+Logistic Regression,0.64,0.78962
+Logistic Regression,0.65,0.79735
+Logistic Regression,0.66,0.80559
+Logistic Regression,0.67,0.81349
+Logistic Regression,0.68,0.82224
+Logistic Regression,0.69,0.83193
+Logistic Regression,0.7,0.83898
+Logistic Regression,0.71,0.84451
+Logistic Regression,0.72,0.85241
+Logistic Regression,0.73,0.85963
+Logistic Regression,0.74,0.86583
+Logistic Regression,0.75,0.87297
+Logistic Regression,0.76,0.88002
+Logistic Regression,0.77,0.88674
+Logistic Regression,0.78,0.8926
+Logistic Regression,0.79,0.89846
+Logistic Regression,0.8,0.90449
+Logistic Regression,0.81,0.91002
+Logistic Regression,0.82,0.91563
+Logistic Regression,0.83,0.92072
+Logistic Regression,0.84,0.92701
+Logistic Regression,0.85,0.93202
+Logistic Regression,0.86,0.93772
+Logistic Regression,0.87,0.94358
+Logistic Regression,0.88,0.94961
+Logistic Regression,0.89,0.95497
+Logistic Regression,0.9,0.95904
+Logistic Regression,0.91,0.96533
+Logistic Regression,0.92,0.96958
+Logistic Regression,0.93,0.97425
+Logistic Regression,0.94,0.97825
+Logistic Regression,0.95,0.98224
+Logistic Regression,0.96,0.9853
+Logistic Regression,0.97,0.98853
+Logistic Regression,0.98,0.99142
+Logistic Regression,0.99,0.99618
+Logistic Regression,1.0,1.0
+Gaussian Naive Bayes,0.0,0.0
+Gaussian Naive Bayes,0.01,0.02507
+Gaussian Naive Bayes,0.02,0.04223
+Gaussian Naive Bayes,0.03,0.06126
+Gaussian Naive Bayes,0.04,0.07732
+Gaussian Naive Bayes,0.05,0.09007
+Gaussian Naive Bayes,0.06,0.10273
+Gaussian Naive Bayes,0.07,0.11607
+Gaussian Naive Bayes,0.08,0.13255
+Gaussian Naive Bayes,0.09,0.14649
+Gaussian Naive Bayes,0.1,0.16034
+Gaussian Naive Bayes,0.11,0.17453
+Gaussian Naive Bayes,0.12,0.1894
+Gaussian Naive Bayes,0.13,0.20444
+Gaussian Naive Bayes,0.14,0.21718
+Gaussian Naive Bayes,0.15,0.22831
+Gaussian Naive Bayes,0.16,0.2442
+Gaussian Naive Bayes,0.17,0.25465
+Gaussian Naive Bayes,0.18,0.26748
+Gaussian Naive Bayes,0.19,0.27895
+Gaussian Naive Bayes,0.2,0.29204
+Gaussian Naive Bayes,0.21,0.30478
+Gaussian Naive Bayes,0.22,0.31473
+Gaussian Naive Bayes,0.23,0.32713
+Gaussian Naive Bayes,0.24,0.33962
+Gaussian Naive Bayes,0.25,0.35007
+Gaussian Naive Bayes,0.26,0.36146
+Gaussian Naive Bayes,0.27,0.37208
+Gaussian Naive Bayes,0.28,0.38228
+Gaussian Naive Bayes,0.29,0.39222
+Gaussian Naive Bayes,0.3,0.40335
+Gaussian Naive Bayes,0.31,0.4155
+Gaussian Naive Bayes,0.32,0.42705
+Gaussian Naive Bayes,0.33,0.43717
+Gaussian Naive Bayes,0.34,0.44881
+Gaussian Naive Bayes,0.35,0.45815
+Gaussian Naive Bayes,0.36,0.46852
+Gaussian Naive Bayes,0.37,0.47778
+Gaussian Naive Bayes,0.38,0.48823
+Gaussian Naive Bayes,0.39,0.49809
+Gaussian Naive Bayes,0.4,0.50837
+Gaussian Naive Bayes,0.41,0.51755
+Gaussian Naive Bayes,0.42,0.52587
+Gaussian Naive Bayes,0.43,0.53547
+Gaussian Naive Bayes,0.44,0.54397
+Gaussian Naive Bayes,0.45,0.55349
+Gaussian Naive Bayes,0.46,0.56309
+Gaussian Naive Bayes,0.47,0.57422
+Gaussian Naive Bayes,0.48,0.58374
+Gaussian Naive Bayes,0.49,0.59215
+Gaussian Naive Bayes,0.5,0.60031
+Gaussian Naive Bayes,0.51,0.60931
+Gaussian Naive Bayes,0.52,0.61679
+Gaussian Naive Bayes,0.53,0.62537
+Gaussian Naive Bayes,0.54,0.63387
+Gaussian Naive Bayes,0.55,0.64551
+Gaussian Naive Bayes,0.56,0.65545
+Gaussian Naive Bayes,0.57,0.66335
+Gaussian Naive Bayes,0.58,0.67109
+Gaussian Naive Bayes,0.59,0.67814
+Gaussian Naive Bayes,0.6,0.68663
+Gaussian Naive Bayes,0.61,0.69428
+Gaussian Naive Bayes,0.62,0.70227
+Gaussian Naive Bayes,0.63,0.71026
+Gaussian Naive Bayes,0.64,0.71884
+Gaussian Naive Bayes,0.65,0.72793
+Gaussian Naive Bayes,0.66,0.73711
+Gaussian Naive Bayes,0.67,0.74688
+Gaussian Naive Bayes,0.68,0.75512
+Gaussian Naive Bayes,0.69,0.7626
+Gaussian Naive Bayes,0.7,0.77033
+Gaussian Naive Bayes,0.71,0.77594
+Gaussian Naive Bayes,0.72,0.78282
+Gaussian Naive Bayes,0.73,0.7914
+Gaussian Naive Bayes,0.74,0.80075
+Gaussian Naive Bayes,0.75,0.80839
+Gaussian Naive Bayes,0.76,0.81732
+Gaussian Naive Bayes,0.77,0.82513
+Gaussian Naive Bayes,0.78,0.83321
+Gaussian Naive Bayes,0.79,0.8406
+Gaussian Naive Bayes,0.8,0.84825
+Gaussian Naive Bayes,0.81,0.85717
+Gaussian Naive Bayes,0.82,0.86439
+Gaussian Naive Bayes,0.83,0.87195
+Gaussian Naive Bayes,0.84,0.88181
+Gaussian Naive Bayes,0.85,0.89014
+Gaussian Naive Bayes,0.86,0.89838
+Gaussian Naive Bayes,0.87,0.90585
+Gaussian Naive Bayes,0.88,0.9152
+Gaussian Naive Bayes,0.89,0.92446
+Gaussian Naive Bayes,0.9,0.93262
+Gaussian Naive Bayes,0.91,0.93925
+Gaussian Naive Bayes,0.92,0.94469
+Gaussian Naive Bayes,0.93,0.9514
+Gaussian Naive Bayes,0.94,0.95938
+Gaussian Naive Bayes,0.95,0.9678
+Gaussian Naive Bayes,0.96,0.97468
+Gaussian Naive Bayes,0.97,0.98139
+Gaussian Naive Bayes,0.98,0.98742
+Gaussian Naive Bayes,0.99,0.99388
+Gaussian Naive Bayes,1.0,1.0
+KNN,0.0,0.0
+KNN,0.01,0.02164
+KNN,0.02,0.04198
+KNN,0.03,0.06268
+KNN,0.04,0.08243
+KNN,0.05,0.09998
+KNN,0.06,0.11657
+KNN,0.07,0.13122
+KNN,0.08,0.14586
+KNN,0.09,0.15945
+KNN,0.1,0.17263
+KNN,0.11,0.18581
+KNN,0.12,0.19904
+KNN,0.13,0.21338
+KNN,0.14,0.22773
+KNN,0.15,0.24207
+KNN,0.16,0.25642
+KNN,0.17,0.26952
+KNN,0.18,0.28218
+KNN,0.19,0.29485
+KNN,0.2,0.30751
+KNN,0.21,0.32017
+KNN,0.22,0.33256
+KNN,0.23,0.34431
+KNN,0.24,0.35606
+KNN,0.25,0.36781
+KNN,0.26,0.37956
+KNN,0.27,0.39131
+KNN,0.28,0.40306
+KNN,0.29,0.4146
+KNN,0.3,0.42581
+KNN,0.31,0.43703
+KNN,0.32,0.44825
+KNN,0.33,0.45947
+KNN,0.34,0.47069
+KNN,0.35,0.48191
+KNN,0.36,0.49313
+KNN,0.37,0.5038
+KNN,0.38,0.51404
+KNN,0.39,0.52428
+KNN,0.4,0.53452
+KNN,0.41,0.54476
+KNN,0.42,0.555
+KNN,0.43,0.56524
+KNN,0.44,0.57548
+KNN,0.45,0.58572
+KNN,0.46,0.59531
+KNN,0.47,0.60456
+KNN,0.48,0.61381
+KNN,0.49,0.62306
+KNN,0.5,0.63231
+KNN,0.51,0.64156
+KNN,0.52,0.65081
+KNN,0.53,0.66006
+KNN,0.54,0.66931
+KNN,0.55,0.67853
+KNN,0.56,0.6875
+KNN,0.57,0.69648
+KNN,0.58,0.70546
+KNN,0.59,0.71443
+KNN,0.6,0.72341
+KNN,0.61,0.73239
+KNN,0.62,0.74136
+KNN,0.63,0.75034
+KNN,0.64,0.75932
+KNN,0.65,0.76742
+KNN,0.66,0.77505
+KNN,0.67,0.78267
+KNN,0.68,0.7903
+KNN,0.69,0.79792
+KNN,0.7,0.80555
+KNN,0.71,0.81317
+KNN,0.72,0.8208
+KNN,0.73,0.82842
+KNN,0.74,0.83567
+KNN,0.75,0.84268
+KNN,0.76,0.84969
+KNN,0.77,0.85669
+KNN,0.78,0.8637
+KNN,0.79,0.87071
+KNN,0.8,0.87771
+KNN,0.81,0.88472
+KNN,0.82,0.89159
+KNN,0.83,0.89838
+KNN,0.84,0.90516
+KNN,0.85,0.91194
+KNN,0.86,0.91872
+KNN,0.87,0.9255
+KNN,0.88,0.93228
+KNN,0.89,0.93864
+KNN,0.9,0.94492
+KNN,0.91,0.9512
+KNN,0.92,0.95748
+KNN,0.93,0.96376
+KNN,0.94,0.9693
+KNN,0.95,0.97481
+KNN,0.96,0.98032
+KNN,0.97,0.98508
+KNN,0.98,0.98963
+KNN,0.99,0.99489
+KNN,1.0,1.0
+Decision Tree,0.0,0.0
+Decision Tree,0.01,0.0329
+Decision Tree,0.02,0.0565
+Decision Tree,0.03,0.07605
+Decision Tree,0.04,0.09667
+Decision Tree,0.05,0.11293
+Decision Tree,0.06,0.13562
+Decision Tree,0.07,0.15282
+Decision Tree,0.08,0.16721
+Decision Tree,0.09,0.18482
+Decision Tree,0.1,0.20047
+Decision Tree,0.11,0.21442
+Decision Tree,0.12,0.2295
+Decision Tree,0.13,0.2436
+Decision Tree,0.14,0.26004
+Decision Tree,0.15,0.27581
+Decision Tree,0.16,0.29167
+Decision Tree,0.17,0.3066
+Decision Tree,0.18,0.31813
+Decision Tree,0.19,0.33389
+Decision Tree,0.2,0.34776
+Decision Tree,0.21,0.36149
+Decision Tree,0.22,0.37522
+Decision Tree,0.23,0.38871
+Decision Tree,0.24,0.40266
+Decision Tree,0.25,0.41572
+Decision Tree,0.26,0.42819
+Decision Tree,0.27,0.4387
+Decision Tree,0.28,0.45025
+Decision Tree,0.29,0.46264
+Decision Tree,0.3,0.47561
+Decision Tree,0.31,0.4886
+Decision Tree,0.32,0.50233
+Decision Tree,0.33,0.51375
+Decision Tree,0.34,0.52528
+Decision Tree,0.35,0.53647
+Decision Tree,0.36,0.54856
+Decision Tree,0.37,0.56066
+Decision Tree,0.38,0.57276
+Decision Tree,0.39,0.58486
+Decision Tree,0.4,0.59489
+Decision Tree,0.41,0.60469
+Decision Tree,0.42,0.61386
+Decision Tree,0.43,0.62413
+Decision Tree,0.44,0.6344
+Decision Tree,0.45,0.64466
+Decision Tree,0.46,0.65419
+Decision Tree,0.47,0.66442
+Decision Tree,0.48,0.67386
+Decision Tree,0.49,0.68329
+Decision Tree,0.5,0.69149
+Decision Tree,0.51,0.70303
+Decision Tree,0.52,0.71381
+Decision Tree,0.53,0.72315
+Decision Tree,0.54,0.7315
+Decision Tree,0.55,0.73984
+Decision Tree,0.56,0.75054
+Decision Tree,0.57,0.75825
+Decision Tree,0.58,0.76574
+Decision Tree,0.59,0.77336
+Decision Tree,0.6,0.78351
+Decision Tree,0.61,0.79213
+Decision Tree,0.62,0.80083
+Decision Tree,0.63,0.81052
+Decision Tree,0.64,0.81925
+Decision Tree,0.65,0.82634
+Decision Tree,0.66,0.83432
+Decision Tree,0.67,0.84004
+Decision Tree,0.68,0.8483
+Decision Tree,0.69,0.85481
+Decision Tree,0.7,0.86073
+Decision Tree,0.71,0.86832
+Decision Tree,0.72,0.87266
+Decision Tree,0.73,0.87874
+Decision Tree,0.74,0.88578
+Decision Tree,0.75,0.89171
+Decision Tree,0.76,0.89681
+Decision Tree,0.77,0.90396
+Decision Tree,0.78,0.90858
+Decision Tree,0.79,0.91291
+Decision Tree,0.8,0.91679
+Decision Tree,0.81,0.92116
+Decision Tree,0.82,0.9266
+Decision Tree,0.83,0.93015
+Decision Tree,0.84,0.93363
+Decision Tree,0.85,0.93783
+Decision Tree,0.86,0.94197
+Decision Tree,0.87,0.94699
+Decision Tree,0.88,0.95127
+Decision Tree,0.89,0.95796
+Decision Tree,0.9,0.9641
+Decision Tree,0.91,0.96935
+Decision Tree,0.92,0.97215
+Decision Tree,0.93,0.97595
+Decision Tree,0.94,0.97866
+Decision Tree,0.95,0.98202
+Decision Tree,0.96,0.98465
+Decision Tree,0.97,0.98751
+Decision Tree,0.98,0.99162
+Decision Tree,0.99,0.99641
+Decision Tree,1.0,1.0
+Random Forest,0.0,0.00102
+Random Forest,0.01,0.04452
+Random Forest,0.02,0.0763
+Random Forest,0.03,0.10256
+Random Forest,0.04,0.1238
+Random Forest,0.05,0.14776
+Random Forest,0.06,0.16739
+Random Forest,0.07,0.18702
+Random Forest,0.08,0.20809
+Random Forest,0.09,0.2267
+Random Forest,0.1,0.24522
+Random Forest,0.11,0.2634
+Random Forest,0.12,0.2815
+Random Forest,0.13,0.29952
+Random Forest,0.14,0.31532
+Random Forest,0.15,0.32832
+Random Forest,0.16,0.34565
+Random Forest,0.17,0.36205
+Random Forest,0.18,0.37548
+Random Forest,0.19,0.38797
+Random Forest,0.2,0.407
+Random Forest,0.21,0.41805
+Random Forest,0.22,0.43062
+Random Forest,0.23,0.44379
+Random Forest,0.24,0.45849
+Random Forest,0.25,0.47209
+Random Forest,0.26,0.48619
+Random Forest,0.27,0.49707
+Random Forest,0.28,0.51007
+Random Forest,0.29,0.52154
+Random Forest,0.3,0.53471
+Random Forest,0.31,0.54661
+Random Forest,0.32,0.55867
+Random Forest,0.33,0.5704
+Random Forest,0.34,0.58076
+Random Forest,0.35,0.59138
+Random Forest,0.36,0.6015
+Random Forest,0.37,0.6122
+Random Forest,0.38,0.62308
+Random Forest,0.39,0.63293
+Random Forest,0.4,0.64228
+Random Forest,0.41,0.65282
+Random Forest,0.42,0.66182
+Random Forest,0.43,0.67125
+Random Forest,0.44,0.68009
+Random Forest,0.45,0.68969
+Random Forest,0.46,0.70006
+Random Forest,0.47,0.70966
+Random Forest,0.48,0.71926
+Random Forest,0.49,0.72818
+Random Forest,0.5,0.73702
+Random Forest,0.51,0.74764
+Random Forest,0.52,0.75673
+Random Forest,0.53,0.76591
+Random Forest,0.54,0.77322
+Random Forest,0.55,0.7829
+Random Forest,0.56,0.79013
+Random Forest,0.57,0.7976
+Random Forest,0.58,0.80602
+Random Forest,0.59,0.81468
+Random Forest,0.6,0.82191
+Random Forest,0.61,0.82989
+Random Forest,0.62,0.83575
+Random Forest,0.63,0.84136
+Random Forest,0.64,0.84748
+Random Forest,0.65,0.8536
+Random Forest,0.66,0.8587
+Random Forest,0.67,0.86532
+Random Forest,0.68,0.87085
+Random Forest,0.69,0.87713
+Random Forest,0.7,0.88393
+Random Forest,0.71,0.88997
+Random Forest,0.72,0.89489
+Random Forest,0.73,0.90008
+Random Forest,0.74,0.90466
+Random Forest,0.75,0.90934
+Random Forest,0.76,0.9141
+Random Forest,0.77,0.91902
+Random Forest,0.78,0.92455
+Random Forest,0.79,0.93033
+Random Forest,0.8,0.93517
+Random Forest,0.81,0.93959
+Random Forest,0.82,0.94435
+Random Forest,0.83,0.94995
+Random Forest,0.84,0.95437
+Random Forest,0.85,0.95803
+Random Forest,0.86,0.96295
+Random Forest,0.87,0.96661
+Random Forest,0.88,0.96992
+Random Forest,0.89,0.97391
+Random Forest,0.9,0.97782
+Random Forest,0.91,0.98063
+Random Forest,0.92,0.98309
+Random Forest,0.93,0.98607
+Random Forest,0.94,0.9887
+Random Forest,0.95,0.99108
+Random Forest,0.96,0.9938
+Random Forest,0.97,0.99575
+Random Forest,0.98,0.99711
+Random Forest,0.99,0.99822
+Random Forest,1.0,1.0
